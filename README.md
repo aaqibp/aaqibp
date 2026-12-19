@@ -2,7 +2,7 @@
 class Profile:
     def __init__(self):
         self.name = "aaqib"
-        self.role = "computer science student | aspiring full stack & infrastructure engineer | software engineer intern"
+        self.role = "computer science student | aspiring infrastructure engineer | software engineer intern"
         self.education = {
             "institution": "university of british columbia",
             "degree": "bachelor of computer science",
